@@ -1,0 +1,21 @@
+# Virtual Env
+aerial_env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Models
+*.h5
+*.pt
+
+# Dataset
+classification_dataset/
+object_detection_dataset/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store

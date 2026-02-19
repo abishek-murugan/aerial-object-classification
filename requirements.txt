@@ -1,0 +1,18 @@
+# Core
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+Pillow
+
+# Deep Learning
+tensorflow
+keras
+
+# Object Detection (Optional)
+ultralytics
+
+# Deployment
+streamlit
